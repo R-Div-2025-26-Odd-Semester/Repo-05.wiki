@@ -6,3 +6,4 @@ BLDC motors and propellers are interlinked with each other, And ESC(Electronic s
 
 SPRINT 2
 <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/b348117f-7469-49b8-87db-8cc2b7b3b82c" />
+Circuit connection is done of Receiver, transmitter and remote.
